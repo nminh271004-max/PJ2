@@ -1,0 +1,45 @@
+node_modules/
+npm-debug.log
+yarn-error.log
+android/.gradle
+android/app/build
+android/app/*.keystore
+**/build/
+ios/Pods/
+*.xcworkspace
+ios/build/
+.expo/
+.expo-shared/
+.env
+*.env
+
+# macOS
+.DS_Store
+
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# Editor
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# Misc
+dist/
+coverage/
+*.tmp
+*.temp
+
+# Metro
+.expo
+
+# Fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots
+fastlane/test_summary.txt
